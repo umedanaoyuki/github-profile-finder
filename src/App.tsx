@@ -1,9 +1,10 @@
 import "./App.css";
+import GithubProfileFinder from "./components";
 
 function App() {
   return (
     <>
-      <p>テスト</p>
+      <GithubProfileFinder />
     </>
   );
 }
